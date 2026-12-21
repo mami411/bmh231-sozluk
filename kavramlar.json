@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "DNS web içindeki alan adlarını IP adresine çözümleyen sistemdir ve internetin telefon rehberi gibi çalışır.",
+    "ornek": "Alan adı çözümleme süreci için DNS sunucuları kullanılır. Bu şu adımlarla gerçekleşir: tarayıcı alan adını DNS sunucusuna gönderir, DNS sunucusu alan adını IP adresine çevirir ve tarayıcıya geri gönderir, tarayıcı bu IP adresini kullanarak web sitesine bağlanır."
+  },
+  {
+    "id": 2,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Flexbox, sitemizi responsive yapmak için kullanılabilecek araçlardan biridir. Bir kapsayıcının içindeki elemanları yan yana veya alt alta dizerek site düzenini korur. Responsive özelliği ise flex-wrap'ten gelir.",
+    "ornek": "Flexbox kullanarak navigasyonunuzdaki elemanları yan yana hizalayabilirsiniz. Flex-wrap özelliğini kullanarak elemanların ekran boyutuna göre alt satıra geçmesini sağlayabilirsiniz."
+  },
+  {
+    "id": 3,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Ekip olarak çalışırken projedeki dosya değişiklilerini kontrol ederek versiyon uyuşmazlığının ve çakışmaların onune geçer.",
+    "ornek": "Git kullanarak projeler farklı sürümler halinde saklanabilir."
+  }
+]
