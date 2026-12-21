@@ -1,0 +1,64 @@
+:root {
+  --ana-renk:#161b22;
+  --vurgu: #1f6feb;
+  --zemin: #0d1117;
+  --yazi: #e6edf3;
+  --kenarlik: #30363d;
+  --soluk-yazi: #8b949e;
+  --link: #58a6ff;
+  --dugme: #21262d;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--yazi);
+  background: var(--zemin);
+}
+
+header {
+  text-align: center;
+  color: white;
+  padding: 1rem 2rem;
+  background: var(--ana-renk);
+  border-bottom: 1px solid var(--kenarlik);
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: var(--ana-renk);
+  color: var(--soluk-yazi); 
+  border-top: 1px solid var(--kenarlik);
+}
+
+nav { 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem;
+}
+.haftalar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+ }
+button { 
+    background: var(--dugme);
+    color: var(--yazi);
+    border: 1px solid var(--kenarlik);
+    padding: 0.4rem 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.secili { 
+    background: var(--vurgu);
+    color: white;
+    border-color: var(--vurgu);
+}
