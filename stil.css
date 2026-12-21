@@ -43,12 +43,16 @@ nav {
     gap: 1rem;
     align-items: center;
     padding: 1rem;
+    max-width: 960px;
+    margin: 0 auto;
 }
+
 .haftalar {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
  }
+
 button { 
     background: var(--dugme);
     color: var(--yazi);
@@ -57,8 +61,57 @@ button {
     border-radius: 6px;
     cursor: pointer;
 }
+
 .secili { 
     background: var(--vurgu);
     color: white;
     border-color: var(--vurgu);
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+#kartlar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.kart {
+  background: var(--ana-renk);
+  padding: 1.5rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 8px;
+}
+
+.etiket {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--link);
+  font-size: 0.8rem;
+  border: 1px solid var(--link);
+}
+
+input{
+    background: var(--zemin);
+    color: var(--yazi);
+    border: 1px solid var(--kenarlik);
+    border-radius: 6px;
+    padding: 0.4rem 0.9rem;
+    font: inherit;
+}
+
+.ingilizce {
+    color: var(--soluk-yazi);
+    font-size: 0.85rem;
+}
+
+#sayac {
+    color: var(--soluk-yazi);
+    margin-bottom: 1rem;
 }
