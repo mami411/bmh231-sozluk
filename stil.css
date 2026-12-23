@@ -23,7 +23,7 @@ body {
 
 header {
   text-align: center;
-  color: white;
+  color: var(--yazi);
   padding: 1rem 2rem;
   background: var(--ana-renk);
   border-bottom: 1px solid var(--kenarlik);
@@ -114,4 +114,14 @@ input{
 #sayac {
     color: var(--soluk-yazi);
     margin-bottom: 1rem;
+}
+body.acik {
+    --zemin: #ffffff;
+    --ana-renk: #f6f8fa;
+    --yazi: #1f2328;
+    --vurgu: #0969da;
+    --kenarlik: #d0d7de;
+    --soluk-yazi: #59636e;
+    --link: #0969da;
+    --dugme: #f6f8fa;
 }

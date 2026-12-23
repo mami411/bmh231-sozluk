@@ -2,6 +2,7 @@ const durum = document.querySelector("#durum");
 const kartlar = document.querySelector("#kartlar");
 const arama = document.querySelector("#arama");
 const sayac = document.querySelector("#sayac");
+const temaDugmesi = document.querySelector("#tema-dugmesi");
 let kavramlar = [];
 let seciliHafta = "tumu";
 const dugmeler = document.querySelectorAll(".haftalar button");
@@ -91,4 +92,13 @@ dugmeler.forEach(dugme => {
   });
 });
 
+temaDugmesi.addEventListener("click", () => {
+    const acikMi = document.body.classList.toggle("acik");
+    if (acikMi) {
+        temaDugmesi.textContent = "Koyu tema";
+} 
+    else {
+        temaDugmesi.textContent = "Açık tema";
+}
+});
 kavramlariYukle();
