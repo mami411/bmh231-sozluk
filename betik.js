@@ -3,6 +3,8 @@ const kartlar = document.querySelector("#kartlar");
 const arama = document.querySelector("#arama");
 const sayac = document.querySelector("#sayac");
 let kavramlar = [];
+let seciliHafta = "tumu";
+const dugmeler = document.querySelectorAll(".haftalar button");
 
 function kartlariCiz(liste) {
   kartlar.replaceChildren();
@@ -46,10 +48,17 @@ function kartlariCiz(liste) {
 function listeyiGuncelle() {
   const aranan = arama.value.trim().toLocaleLowerCase("tr");
 
-  const sonuc = kavramlar.filter(kavram =>
-    kavram.terim.toLocaleLowerCase("tr").includes(aranan) ||
-    kavram.tanim.toLocaleLowerCase("tr").includes(aranan)
-  );
+  const sonuc = kavramlar.filter(kavram => {
+    const haftaUygun =
+      seciliHafta === "tumu" ||
+      kavram.hafta === Number(seciliHafta);
+
+    const aramaUygun =
+      kavram.terim.toLocaleLowerCase("tr").includes(aranan) ||
+      kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+
+    return haftaUygun && aramaUygun;
+  });
 
   kartlariCiz(sonuc);
 }
@@ -72,4 +81,14 @@ async function kavramlariYukle() {
 }
 
 arama.addEventListener("input", listeyiGuncelle);
+
+dugmeler.forEach(dugme => {
+  dugme.addEventListener("click", () => {
+    seciliHafta = dugme.dataset.hafta;
+    dugmeler.forEach(d => d.classList.remove("secili"));
+    dugme.classList.add("secili");
+    listeyiGuncelle();
+  });
+});
+
 kavramlariYukle();
