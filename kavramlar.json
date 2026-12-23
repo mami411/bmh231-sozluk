@@ -22,5 +22,221 @@
     "hafta": 4,
     "tanim": "Ekip olarak çalışırken projedeki dosya değişiklilerini kontrol ederek versiyon uyuşmazlığının ve çakışmaların onune geçer.",
     "ornek": "Git kullanarak projeler farklı sürümler halinde saklanabilir."
-  }
+  },
+      {
+    "id": 4,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "HTTP tarayıcı ile sunucu arasındaki iletişimi sağlayan protokoldür.",
+    "ornek": "Bir web sitesine girmek istediğimizde tarayıcı sunucuya istek gönderir ve sunucu da bu isteğe karşılık olarak sayfanın içeriğini gönderir."
+  },
+  {
+    "id": 5,
+    "terim": "Durum kodu",
+    "ingilizce": "Status Code",
+    "hafta": 3,
+    "tanim": "Durum kodu sunucuya gönderdiğimiz isteğin sonucunu bize bildiren üç basamaklı sayıdır.",
+    "ornek": "Bir web sitesinde bulunmayan bir sayfaya girmeye çalıştığımızda karşımıza çıkan 404 kodu sayfanın bulunamadığını belirtir."
+  },
+  {
+    "id": 6,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 3,
+    "tanim": "URL internet üzerindeki bir kaynağın adresidir ve o kaynağa ulaşmamızı sağlar.",
+    "ornek": "Google'a girmek için tarayıcının adres kısmına yazdığımız https://www.google.com bir URL'dir."
+  },
+  {
+    "id": 7,
+    "terim": "GitHub",
+    "ingilizce": "GitHub",
+    "hafta": 4,
+    "tanim": "GitHub yaptığımız projeleri internet ortamında saklayabildiğimiz ve başkalarıyla paylaşabildiğimiz bir platformdur.",
+    "ornek": "Yaptığımız bir web sitesinin kodlarını GitHub'a yükleyerek hem saklayabiliriz hem de arkadaşlarımızın bu kodlara ulaşmasını sağlayabiliriz."
+  },
+  {
+    "id": 8,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Commit projemizde yaptığımız değişiklikleri Git ile bir açıklama yazarak kaydetme işlemidir.",
+    "ornek": "Web sitemize bir arama kutusu ekledikten sonra arama kutusu eklendi şeklinde bir açıklama yazarak commit atabiliriz."
+  },
+  {
+    "id": 9,
+    "terim": "GitHub Pages",
+    "ingilizce": "GitHub Pages",
+    "hafta": 4,
+    "tanim": "GitHub Pages GitHub'a yüklediğimiz statik web sitelerini internet üzerinde yayınlamamızı sağlayan bir hizmettir.",
+    "ornek": "Yaptığımız kavram sözlüğünü GitHub'a yükledikten sonra GitHub Pages üzerinden yayınlayarak siteye bir bağlantı ile girilmesini sağlayabiliriz."
+  },
+  {
+    "id": 10,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Semantik HTML web sayfasını oluştururken kullandığımız etiketleri anlamlarına ve kullanım amaçlarına göre seçmemizdir.",
+    "ornek": "Web sitesinin üst kısmını oluştururken header, menü kısmını oluştururken nav ve alt kısmını oluştururken footer etiketini kullanabiliriz."
+  },
+  {
+    "id": 11,
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "CSS Grid web sitesindeki elemanları satır ve sütunlara ayırarak düzenlememizi sağlar.",
+    "ornek": "Yaptığımız kavram sözlüğündeki kartların her satırda üç tane olacak şekilde sıralanmasını CSS Grid kullanarak sağlayabiliriz."
+  },
+  {
+    "id": 12,
+    "terim": "Duyarlı tasarım",
+    "ingilizce": "Responsive Design",
+    "hafta": 5,
+    "tanim": "Duyarlı tasarım web sitesinin görüntülendiği cihazın ekran boyutuna göre kendisini ayarlamasıdır.",
+    "ornek": "Bir web sitesine bilgisayardan girdiğimizde yan yana duran kartların telefondan girdiğimizde alt alta sıralanmasıdır."
+  },
+  {
+    "id": 13,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "DOM tarayıcının HTML dosyasından oluşturduğu ve JavaScript ile sayfadaki elemanlara ulaşmamızı sağlayan bir yapıdır.",
+    "ornek": "HTML içerisinde oluşturduğumuz bir başlığa JavaScript üzerinden document.querySelector kullanarak ulaşabilir ve içerisindeki yazıyı değiştirebiliriz."
+  },
+  {
+    "id": 14,
+    "terim": "Olay dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Olay dinleyici bir eleman üzerinde belirlediğimiz bir olay gerçekleştiğinde istediğimiz kodun çalışmasını sağlar.",
+    "ornek": "Sitemizdeki tema değiştirme butonuna addEventListener ile tıklama olayı ekleyerek butona her tıkladığımızda temanın değişmesini sağlayabiliriz."
+  },
+  {
+    "id": 15,
+    "terim": "textContent",
+    "ingilizce": "Text Content",
+    "hafta": 6,
+    "tanim": "textContent JavaScript ile bir HTML elemanının içerisindeki yazıyı almamızı veya değiştirmemizi sağlayan özelliktir.",
+    "ornek": "Sitemizde koyu temaya geçtiğimizde tema butonunun üzerinde yazan Koyu tema yazısını textContent kullanarak Açık tema olarak değiştirebiliriz."
+  },
+  {
+    "id": 16,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "JSON verileri belirli bir düzende saklamak ve aktarmak için kullandığımız bir veri formatıdır.",
+    "ornek": "Bu kavram sözlüğünde bulunan kavramların isimlerini, İngilizce karşılıklarını, haftalarını, tanımlarını ve örneklerini JSON dosyasında tutuyoruz."
+  },
+  {
+    "id": 17,
+    "terim": "fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "fetch JavaScript içerisinde bir adrese istek göndermemizi ve oradan veri almamızı sağlayan fonksiyondur.",
+    "ornek": "Kavramlar.json dosyasının içerisindeki kavramları web sitemizde gösterebilmek için fetch ile bu dosyaya istek göndererek verileri alıyoruz."
+  },
+  {
+    "id": 18,
+    "terim": "async/await",
+    "ingilizce": "Async/Await",
+    "hafta": 7,
+    "tanim": "async ve await JavaScript içerisinde tamamlanması zaman alan işlemlerin sonucunu bekleyerek işlem yapmamızı sağlar.",
+    "ornek": "Kavramları yükleyen fonksiyonumuzu async olarak tanımlayıp fetch işleminin başına await yazarak veriler gelene kadar fonksiyonun o kısmında beklemesini sağlıyoruz."
+  },
+  {
+    "id": 19,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Promise JavaScript içerisinde henüz tamamlanmamış bir işlemin sonucunu temsil eden yapıdır.",
+    "ornek": "Fetch ile bir dosyadan veri almak istediğimizde bize bir Promise döner. İstek başarılı olursa yanıtı alırız, bağlantıda bir sorun olursa hata alabiliriz."
+  },
+  {
+    "id": 20,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Bileşen bir web sitesini oluşturan ve ihtiyaç duyduğumuzda tekrar kullanabildiğimiz parçalardır.",
+    "ornek": "Bir web sitesinde aynı tasarıma sahip birden fazla ürün kartı varsa her birini ayrı ayrı yazmak yerine bir tane kart bileşeni oluşturup içerisindeki bilgileri değiştirerek kullanabiliriz."
+  },
+  {
+    "id": 21,
+    "terim": "Durum",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "State bir uygulamanın o anki durumunu tutan ve yapılan işlemlere göre değişebilen verilerdir.",
+    "ornek": "Kavram sözlüğümüzde hangi haftanın seçili olduğunu seciliHafta değişkeninde tutuyoruz ve başka bir haftaya tıkladığımızda bu değişkenin değeri değişiyor."
+  },
+  {
+    "id": 22,
+    "terim": "Reaktivite",
+    "ingilizce": "Reactivity",
+    "hafta": 9,
+    "tanim": "Reaktivite bir veride değişiklik olduğunda o verinin kullanıldığı yerlerin otomatik olarak güncellenmesidir.",
+    "ornek": "Bir alışveriş sitesinde sepete ürün eklediğimizde sayfayı yenilememize gerek kalmadan sepetin üzerindeki ürün sayısının değişmesidir."
+  },
+  {
+    "id": 23,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "CSR web sitesinin içeriğinin kullanıcının tarayıcısında JavaScript ile oluşturulmasıdır.",
+    "ornek": "Yaptığımız kavram sözlüğünde önce HTML sayfası açılıyor daha sonra JavaScript ile JSON dosyasındaki verileri alıp kartları oluşturuyoruz."
+  },
+  {
+    "id": 24,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "SSR kullanıcı bir web sayfasına istek gönderdiğinde sayfanın sunucuda hazırlanıp kullanıcıya gönderilmesidir.",
+    "ornek": "Bir haber sitesine girdiğimizde sunucu güncel haberleri alıp HTML sayfasını oluşturur ve oluşturduğu sayfayı tarayıcımıza gönderir."
+  },
+  {
+    "id": 25,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "SSG web sitesindeki sayfaların site yayınlanmadan önce oluşturulup hazır halde tutulmasıdır.",
+    "ornek": "Bir blog sitesindeki yazılar önceden HTML dosyalarına dönüştürülür ve kullanıcı siteye girdiğinde daha önceden hazırlanmış olan bu sayfalar kullanıcıya gönderilir."
+  },
+  {
+    "id": 26,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Hydration önceden hazırlanmış olan HTML sayfasının JavaScript ile etkileşimli hale getirilmesi işlemidir.",
+    "ornek": "Bir web sitesine girdiğimizde butonlar ekranda görünür fakat henüz çalışmayabilir. JavaScript yüklendikten sonra bu butonlara tıklayarak işlem yapabilir hale geliriz."
+  },
+  {
+    "id": 27,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "Node.js JavaScript kodlarını tarayıcıya ihtiyaç duymadan çalıştırmamızı sağlayan bir çalışma ortamıdır.",
+    "ornek": "Bilgisayarımızda oluşturduğumuz bir JavaScript dosyasını terminale node deneme.js yazarak tarayıcı açmadan çalıştırabiliriz."
+  },
+  {
+    "id": 28,
+    "terim": "npm",
+    "ingilizce": "Node Package Manager",
+    "hafta": 11,
+    "tanim": "npm JavaScript ile proje geliştirirken ihtiyaç duyduğumuz hazır paketleri indirip projemize eklememizi sağlayan bir paket yöneticisidir.",
+    "ornek": "Projemizde Express kullanmak istediğimizde terminale npm install express yazarak gerekli paketi indirip projemize ekleyebiliriz."
+  },
+  {
+    "id": 29,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer Application Programming Interface",
+    "hafta": 11,
+    "tanim": "REST API uygulamaların HTTP isteklerini kullanarak birbirleriyle veri alışverişi yapmasını sağlayan bir API tasarım şeklidir.",
+    "ornek": "Bir hava durumu uygulamasında Yozgat'ı seçtiğimizde uygulama sunucuya GET isteği gönderir ve sunucudan gelen hava durumu bilgilerini ekranda gösterir."
+  },
+  {
+  "id": 30,
+  "terim": "createElement",
+  "ingilizce": "Create Element",
+  "hafta": 6,
+  "tanim": "yeni bir HTML elemanı oluşturmamızıı salayan metottur.",
+  "ornek": "her kavram için ayrı ayrı kod yazmak yerine createElement ile kartları ve kartların içerisindeki başlıkları, tanımları ve örnekleri oluşturuyoruz."
+}
 ]
