@@ -236,7 +236,7 @@
   "terim": "createElement",
   "ingilizce": "Create Element",
   "hafta": 6,
-  "tanim": "yeni bir HTML elemanı oluşturmamızıı salayan metottur.",
-  "ornek": "her kavram için ayrı ayrı kod yazmak yerine createElement ile kartları ve kartların içerisindeki başlıkları, tanımları ve örnekleri oluşturuyoruz."
+  "tanim": "Yeni bir HTML elemanı oluşturmamızı sağlayan metottur.",
+  "ornek": "Her kavram için ayrı ayrı kod yazmak yerine createElement ile kartları ve kartların içerisindeki başlıkları, tanımları ve örnekleri oluşturuyoruz."
 }
 ]
